@@ -14,8 +14,6 @@
 
 # クレジット
 - [アイコン](https://www.ac-illust.com/main/detail.php?id=1774862&wo)
-- [メインソース](https://www3.nhk.or.jp/news/traffic/)
-- [サブソース](https://mainichi.jp/traffic/etc/a.html)
 
 # 要望
 要望などは[Issues](https://github.com/radian462/TrainInfo-Bot-Wiki/issues)にお願いします。
