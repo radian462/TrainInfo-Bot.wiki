@@ -16,5 +16,5 @@
 # クレジット
 - [アイコン](https://www.ac-illust.com/main/detail.php?id=1774862&wo)
 
-# 要望
-要望などは[Issues](https://github.com/radian462/TrainInfo-Bot-Wiki/issues)にお願いします。
+# 要望・バグ報告
+要望・バグ報告などは[Issues](https://github.com/radian462/TrainInfo-Bot-Wiki/issues)にお願いします。
